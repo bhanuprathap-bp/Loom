@@ -1,6 +1,6 @@
 @file:Suppress("UnstableApiUsage")
 
-include(":baselineprofile")
+//include(":baselineprofile")
 // --- FIX: Silences standard Gradle Incubating warnings ---
 
 pluginManagement {

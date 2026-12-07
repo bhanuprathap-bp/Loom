@@ -7,7 +7,7 @@ plugins {
     alias(libs.plugins.ksp)
     alias(libs.plugins.hilt)
     id("org.jetbrains.kotlin.plugin.serialization")
-    id("androidx.baselineprofile")
+    // id("androidx.baselineprofile")
 }
 
 android {
@@ -81,7 +81,7 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.androidx.activity.compose)
-    "baselineProfile"(project(":baselineprofile"))
+    // "baselineProfile"(project(":baselineprofile"))
 
     // --- FIX: Deduplicated Compose BOM implementation ---
     val composeBom = platform(libs.androidx.compose.bom)
